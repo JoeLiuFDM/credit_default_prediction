@@ -1,0 +1,8 @@
+model,parameter,value
+decision_tree,class_weight,
+decision_tree,criterion,entropy
+decision_tree,max_depth,13
+decision_tree,max_features,
+decision_tree,min_samples_leaf,7
+decision_tree,min_samples_split,43
+decision_tree,splitter,best

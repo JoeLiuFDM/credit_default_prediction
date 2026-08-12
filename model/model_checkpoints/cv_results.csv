@@ -1,0 +1,6 @@
+model,tuning_score
+decision_tree,"           model  best_score  \
+0  decision_tree      0.9172   
+
+                                         best_params  
+0  {'class_weight': None, 'criterion': 'entropy',...  "
